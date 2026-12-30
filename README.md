@@ -312,5 +312,3 @@ skipped on other hosts.
   accepts only the AppImage and the macOS build only the `.run` binary.
 - No third-party artwork is bundled. The AppImage build generates a minimal
   original placeholder icon because `appimagetool` requires one.
-- The installer may need ~20 GB of free disk space during a build; that is
-  handled by the WiiCompiled setup itself.
