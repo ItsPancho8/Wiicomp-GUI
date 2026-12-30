@@ -1,4 +1,4 @@
-# WiiCompiled GUI
+# WiiCompiled-gui-installer
 
 A small **Tkinter** front-end for the **WiiCompiled Setup** binaries published on
 the [WiiCompiled Releases page](https://github.com/patchzyy/Wiicompiled/releases):
